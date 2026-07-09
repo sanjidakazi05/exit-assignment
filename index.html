@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- header with title and connecting css, js -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <Title>My Snack Tracker</Title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <!-- title of page -->
+
+    <header>
+        <h1>My Snack Tracker</h1>
+    </header>
+
+    <main>
+
+        <!-- search bar  -->
+        <input
+        type="text"
+        id="search"
+        placeholder="Search snacks"
+        >
+
+        <!-- form to add snacks -->
+
+        <form id="form">
+
+            <label>
+                name 
+                <input type="text" name="name">
+            </label>
+
+            <label>
+                category
+                <input type="text" name="category">
+            </label>
+
+            <label>
+                calories
+                <input type="number" name="calories">
+            </label>
+
+            <button type="submit"> add your snack! </button>
+
+        </form>
+
+        <p id="error"></p>
+        <ul id="list"></ul>
+           
+
+    </main>
+
+
+
+</body>
+
+</html>
